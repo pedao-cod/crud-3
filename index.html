@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Contatos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Cadastro</h1>
+
+    <!-- Mensagem de feedback (erro ou sucesso) -->
+    <div id="mensagem" class="mensagem oculto"></div>
+
+    <!-- Formulário -->
+    <div class="card">
+      <div class="campo">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" placeholder="Digite o nome" maxlength="100" />
+        <span class="erro-campo" id="erro-nome"></span>
+      </div>
+
+      <div class="campo">
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" placeholder="(00) 00000-0000" maxlength="20" />
+        <span class="erro-campo" id="erro-telefone"></span>
+      </div>
+
+      <!-- id oculto usado na edição -->
+      <input type="hidden" id="editando-id" value="" />
+
+      <div class="botoes-form">
+        <button id="btn-salvar" onclick="salvar()">Cadastrar</button>
+        <button id="btn-cancelar" class="btn-cancelar oculto" onclick="cancelarEdicao()">Cancelar</button>
+      </div>
+    </div>
+
+    <!-- Tabela de contatos -->
+    <div class="card" id="card-tabela">
+      <table id="tabela">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Telefone</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="corpo-tabela">
+          <tr><td colspan="4" class="vazio">Carregando...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  padding: 32px 16px;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* ── Cartão ─────────────────────────────── */
+.card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+/* ── Campos ─────────────────────────────── */
+.campo {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+input[type="text"],
+input[type="tel"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+input:focus {
+  border-color: #6c63ff;
+}
+
+input.invalido {
+  border-color: #e53e3e;
+}
+
+.erro-campo {
+  display: block;
+  font-size: 12px;
+  color: #e53e3e;
+  margin-top: 4px;
+  min-height: 16px;
+}
+
+/* ── Botões do formulário ────────────────── */
+.botoes-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+#btn-salvar {
+  background: #6c63ff;
+  color: #fff;
+}
+
+#btn-salvar:hover   { background: #5a52e0; }
+#btn-salvar:active  { opacity: 0.85; }
+#btn-salvar:disabled { background: #aaa; cursor: not-allowed; }
+
+.btn-cancelar {
+  background: #f0f0f0;
+  color: #555;
+}
+
+.btn-cancelar:hover { background: #e0e0e0; }
+
+/* ── Mensagem de feedback ────────────────── */
+.mensagem {
+  padding: 12px 16px;
+  border-radius: 7px;
+  font-size: 14px;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.mensagem.sucesso {
+  background: #e6ffed;
+  color: #276749;
+  border: 1px solid #9ae6b4;
+}
+
+.mensagem.erro {
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #feb2b2;
+}
+
+/* ── Tabela ─────────────────────────────── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 2px solid #eee;
+  color: #777;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #fafafa; }
+
+.vazio {
+  text-align: center;
+  color: #aaa;
+  padding: 24px;
+}
+
+/* ── Botões da tabela ───────────────────── */
+.btn-editar,
+.btn-excluir {
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  margin-right: 6px;
+  cursor: pointer;
+  border: 1px solid;
+}
+
+.btn-editar {
+  background: #fff;
+  color: #6c63ff;
+  border-color: #6c63ff;
+}
+.btn-editar:hover { background: #f3f2ff; }
+
+.btn-excluir {
+  background: #fff;
+  color: #e53e3e;
+  border-color: #e53e3e;
+}
+.btn-excluir:hover { background: #fff5f5; }
+
+/* ── Utilitários ────────────────────────── */
+.oculto { display: none !important; }
